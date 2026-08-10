@@ -1,0 +1,5 @@
+; 2026 年收入记录；以下内容均为虚构示例
+
+2026-01-05 * "示例公司" "一月工资（虚构）"
+  Assets:Bank:Primary           12000.00 CNY
+  Income:Employer:Salary      -12000.00 CNY

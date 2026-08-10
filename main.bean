@@ -1,0 +1,13 @@
+; Beancount 个人账本模板
+; 本仓库只包含虚构数据，可以放心用于公开教学。
+
+option "title" "Beancount Blog Demo"
+option "operating_currency" "CNY"
+2026-01-01 custom "fava-option" "language" "zh"
+
+include "accounts/assets.bean"
+include "accounts/expense.bean"
+include "accounts/income.bean"
+
+include "2026/0000.bean"
+include "stocks/0000.bean"

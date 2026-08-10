@@ -1,0 +1,6 @@
+; 支出账户（虚构示例）
+
+1970-01-01 open Expenses:Eating:Normal CNY ; 日常餐饮
+1970-01-01 open Expenses:Traffic:Subway CNY ; 公共交通
+1970-01-01 open Expenses:Home:DailyNecessities CNY ; 家庭日用品
+1970-01-01 open Expenses:Subscription:EfficiencyTools CNY ; 软件订阅

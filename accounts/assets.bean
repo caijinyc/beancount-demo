@@ -1,0 +1,5 @@
+; 资产、负债和权益账户（虚构示例）
+
+1970-01-01 open Equity:OpenBalance CNY ; 用于账户初始化
+1970-01-01 open Assets:Bank:Primary CNY ; 示例储蓄卡
+1970-01-01 open Liabilities:CreditCard:Primary CNY ; 示例信用卡

@@ -1,0 +1,9 @@
+; 2026 年余额断言和平账说明；以下金额均为虚构示例
+
+2026-01-01 * "期初余额（虚构）"
+  Assets:Bank:Primary           10000.00 CNY
+  Equity:OpenBalance           -10000.00 CNY
+
+; balance 会检查指定日期开始前的余额是否与预期一致
+2026-01-16 balance Liabilities:CreditCard:Primary       0.00 CNY
+2026-01-16 balance Assets:Bank:Primary               21763.50 CNY

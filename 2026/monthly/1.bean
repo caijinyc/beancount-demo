@@ -1,0 +1,13 @@
+; 2026 年 1 月日常流水；以下内容均为虚构示例
+
+2026-01-06 * "示例超市" "日用品"
+  Expenses:Home:DailyNecessities    128.50 CNY
+  Liabilities:CreditCard:Primary   -128.50 CNY
+
+2026-01-08 * "示例地铁" "公共交通"
+  Expenses:Traffic:Subway            12.00 CNY
+  Assets:Bank:Primary               -12.00 CNY
+
+2026-01-10 * "示例咖啡店" "咖啡"
+  Expenses:Eating:Normal             28.00 CNY
+  Assets:Bank:Primary               -28.00 CNY

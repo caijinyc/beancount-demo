@@ -1,0 +1,7 @@
+interface:
+  display_name: "Beancount 账单导入"
+  short_description: "导入、分类、去重并核对个人 Beancount 账本"
+  default_prompt: "使用 $beancount-ledger-import 导入这批账单，先列出可入账、重复、退款和待确认项目，等我确认后再更新并校验账本。"
+
+policy:
+  allow_implicit_invocation: true

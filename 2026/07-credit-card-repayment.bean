@@ -1,0 +1,5 @@
+; 2026 年信用卡还款记录；以下内容为虚构示例
+
+2026-01-15 * "示例信用卡还款"
+  Liabilities:CreditCard:Primary   196.50 CNY
+  Assets:Bank:Primary             -196.50 CNY

@@ -1,0 +1,19 @@
+.DS_Store
+.idea/
+.vscode/
+node_modules/
+
+# 原始账单、截图、报表和中间 review 文件不要提交
+reports/
+imports/
+raw/
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.numbers
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.heic
